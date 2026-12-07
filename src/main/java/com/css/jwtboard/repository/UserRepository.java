@@ -10,6 +10,6 @@ public interface UserRepository extends JpaRepository<SiteUser, Long>{
 
 	Optional<SiteUser> findByUsername(String username);
 	
-	boolean existsByByUsername(String username);
+	boolean existsByUsername(String username);
 	
 }
